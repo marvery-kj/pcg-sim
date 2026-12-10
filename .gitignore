@@ -1,0 +1,25 @@
+# 依赖 / 构建产物
+node_modules/
+site/index.html.bak
+*.log
+*.tmp
+
+# 本地缓存：游戏包副本、Chrome profile、存档快照 —— 绝不提交
+_cache/
+_dist/
+dist/
+_archive/
+.handoff/
+
+# 本机存档 / 派队表 / 回归输出（因人而异）
+out-*.json
+out-*.txt
+out-*.png
+*_diffgame*.txt
+_*.txt
+_*.js
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini

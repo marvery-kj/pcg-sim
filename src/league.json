@@ -1,0 +1,945 @@
+{
+ "byReg": {
+  "kanto": {
+   "members": [
+    {
+     "leader": "Olga",
+     "sprite": "lorelei",
+     "type": "ice",
+     "champion": false,
+     "power": 0.36,
+     "team": [
+      {
+       "id": 87,
+       "level": 54
+      },
+      {
+       "id": 91,
+       "level": 53
+      },
+      {
+       "id": 73,
+       "level": 55
+      },
+      {
+       "id": 80,
+       "level": 54
+      },
+      {
+       "id": 124,
+       "level": 56
+      },
+      {
+       "id": 131,
+       "level": 56
+      }
+     ]
+    },
+    {
+     "leader": "Aldo",
+     "sprite": "bruno",
+     "type": "fighting",
+     "champion": false,
+     "power": 0.48,
+     "team": [
+      {
+       "id": 95,
+       "level": 53
+      },
+      {
+       "id": 107,
+       "level": 55
+      },
+      {
+       "id": 57,
+       "level": 56
+      },
+      {
+       "id": 106,
+       "level": 55
+      },
+      {
+       "id": 95,
+       "level": 56
+      },
+      {
+       "id": 68,
+       "level": 58
+      }
+     ]
+    },
+    {
+     "leader": "Agatha",
+     "sprite": "agatha",
+     "type": "ghost",
+     "champion": false,
+     "power": 0.73,
+     "team": [
+      {
+       "id": 94,
+       "level": 56
+      },
+      {
+       "id": 42,
+       "level": 56
+      },
+      {
+       "id": 110,
+       "level": 56
+      },
+      {
+       "id": 93,
+       "level": 55
+      },
+      {
+       "id": 24,
+       "level": 58
+      },
+      {
+       "id": 94,
+       "level": 60
+      }
+     ]
+    },
+    {
+     "leader": "Peter",
+     "sprite": "lance",
+     "type": "dragon",
+     "champion": false,
+     "power": 0.57,
+     "team": [
+      {
+       "id": 130,
+       "level": 58
+      },
+      {
+       "id": 148,
+       "level": 56
+      },
+      {
+       "id": 117,
+       "level": 58
+      },
+      {
+       "id": 148,
+       "level": 56
+      },
+      {
+       "id": 142,
+       "level": 60
+      },
+      {
+       "id": 149,
+       "level": 62
+      }
+     ]
+    },
+    {
+     "leader": "Blue",
+     "sprite": "blue",
+     "type": "normal",
+     "champion": true,
+     "power": 1.72,
+     "team": [
+      {
+       "id": 18,
+       "level": 59
+      },
+      {
+       "id": 65,
+       "level": 57
+      },
+      {
+       "id": 112,
+       "level": 59
+      },
+      {
+       "id": 103,
+       "level": 61
+      },
+      {
+       "id": 59,
+       "level": 61
+      },
+      {
+       "id": 9,
+       "level": 65
+      }
+     ]
+    }
+   ],
+   "types": [
+    "ice",
+    "fighting",
+    "ghost",
+    "dragon",
+    "normal"
+   ],
+   "chapters": [
+    {
+     "name": "Conseil 4 : Olga",
+     "ace": 80
+    },
+    {
+     "name": "Conseil 4 : Aldo",
+     "ace": 85
+    },
+    {
+     "name": "Conseil 4 : Agatha",
+     "ace": 90
+    },
+    {
+     "name": "Conseil 4 : Peter",
+     "ace": 95
+    },
+    {
+     "name": "Maître de la Ligue",
+     "ace": 95
+    }
+   ]
+  },
+  "johto": {
+   "members": [
+    {
+     "leader": "Clément",
+     "sprite": "will",
+     "type": "psychic",
+     "champion": false,
+     "power": 0.4,
+     "team": [
+      {
+       "id": 178,
+       "level": 40
+      },
+      {
+       "id": 203,
+       "level": 41
+      },
+      {
+       "id": 124,
+       "level": 41
+      },
+      {
+       "id": 103,
+       "level": 41
+      },
+      {
+       "id": 80,
+       "level": 41
+      },
+      {
+       "id": 178,
+       "level": 42
+      }
+     ]
+    },
+    {
+     "leader": "Koga",
+     "sprite": "koga-hgss",
+     "type": "poison",
+     "champion": false,
+     "power": 0.57,
+     "team": [
+      {
+       "id": 168,
+       "level": 40
+      },
+      {
+       "id": 49,
+       "level": 41
+      },
+      {
+       "id": 73,
+       "level": 42
+      },
+      {
+       "id": 205,
+       "level": 43
+      },
+      {
+       "id": 89,
+       "level": 42
+      },
+      {
+       "id": 169,
+       "level": 44
+      }
+     ]
+    },
+    {
+     "leader": "Aldo",
+     "sprite": "bruno-hgss",
+     "type": "fighting",
+     "champion": false,
+     "power": 0.75,
+     "team": [
+      {
+       "id": 237,
+       "level": 42
+      },
+      {
+       "id": 106,
+       "level": 42
+      },
+      {
+       "id": 107,
+       "level": 42
+      },
+      {
+       "id": 95,
+       "level": 43
+      },
+      {
+       "id": 214,
+       "level": 43
+      },
+      {
+       "id": 68,
+       "level": 46
+      }
+     ]
+    },
+    {
+     "leader": "Marion",
+     "sprite": "karen",
+     "type": "dark",
+     "champion": false,
+     "power": 0.82,
+     "team": [
+      {
+       "id": 197,
+       "level": 42
+      },
+      {
+       "id": 45,
+       "level": 42
+      },
+      {
+       "id": 215,
+       "level": 43
+      },
+      {
+       "id": 198,
+       "level": 44
+      },
+      {
+       "id": 94,
+       "level": 45
+      },
+      {
+       "id": 229,
+       "level": 47
+      }
+     ]
+    },
+    {
+     "leader": "Peter",
+     "sprite": "lance-hgss",
+     "type": "dragon",
+     "champion": true,
+     "power": 1.2,
+     "team": [
+      {
+       "id": 130,
+       "level": 44
+      },
+      {
+       "id": 149,
+       "level": 47
+      },
+      {
+       "id": 149,
+       "level": 47
+      },
+      {
+       "id": 142,
+       "level": 46
+      },
+      {
+       "id": 6,
+       "level": 46
+      },
+      {
+       "id": 149,
+       "level": 50
+      }
+     ]
+    }
+   ],
+   "types": [
+    "psychic",
+    "poison",
+    "fighting",
+    "dark",
+    "dragon"
+   ],
+   "chapters": [
+    {
+     "name": "Conseil 4 : Clément",
+     "ace": 80
+    },
+    {
+     "name": "Conseil 4 : Koga",
+     "ace": 85
+    },
+    {
+     "name": "Conseil 4 : Aldo",
+     "ace": 90
+    },
+    {
+     "name": "Conseil 4 : Marion",
+     "ace": 95
+    },
+    {
+     "name": "Maître de la Ligue",
+     "ace": 95
+    }
+   ]
+  },
+  "hoenn": {
+   "members": [
+    {
+     "leader": "Damien",
+     "sprite": "sidney",
+     "type": "dark",
+     "champion": false,
+     "power": 0.42,
+     "team": [
+      {
+       "id": 262,
+       "level": 46
+      },
+      {
+       "id": 275,
+       "level": 48
+      },
+      {
+       "id": 332,
+       "level": 46
+      },
+      {
+       "id": 342,
+       "level": 48
+      },
+      {
+       "id": 302,
+       "level": 47
+      },
+      {
+       "id": 359,
+       "level": 49
+      }
+     ]
+    },
+    {
+     "leader": "Spectra",
+     "sprite": "phoebe",
+     "type": "ghost",
+     "champion": false,
+     "power": 0.47,
+     "team": [
+      {
+       "id": 356,
+       "level": 48
+      },
+      {
+       "id": 354,
+       "level": 49
+      },
+      {
+       "id": 302,
+       "level": 50
+      },
+      {
+       "id": 355,
+       "level": 48
+      },
+      {
+       "id": 354,
+       "level": 49
+      },
+      {
+       "id": 356,
+       "level": 51
+      }
+     ]
+    },
+    {
+     "leader": "Glacia",
+     "sprite": "glacia",
+     "type": "ice",
+     "champion": false,
+     "power": 0.63,
+     "team": [
+      {
+       "id": 364,
+       "level": 50
+      },
+      {
+       "id": 362,
+       "level": 50
+      },
+      {
+       "id": 364,
+       "level": 52
+      },
+      {
+       "id": 362,
+       "level": 52
+      },
+      {
+       "id": 365,
+       "level": 51
+      },
+      {
+       "id": 365,
+       "level": 53
+      }
+     ]
+    },
+    {
+     "leader": "Aragon",
+     "sprite": "drake",
+     "type": "dragon",
+     "champion": false,
+     "power": 0.52,
+     "team": [
+      {
+       "id": 372,
+       "level": 52
+      },
+      {
+       "id": 334,
+       "level": 54
+      },
+      {
+       "id": 330,
+       "level": 53
+      },
+      {
+       "id": 230,
+       "level": 53
+      },
+      {
+       "id": 330,
+       "level": 53
+      },
+      {
+       "id": 373,
+       "level": 55
+      }
+     ]
+    },
+    {
+     "leader": "Pierre Rochard",
+     "sprite": "steven",
+     "type": "steel",
+     "champion": true,
+     "power": 1.11,
+     "team": [
+      {
+       "id": 227,
+       "level": 57
+      },
+      {
+       "id": 344,
+       "level": 55
+      },
+      {
+       "id": 306,
+       "level": 56
+      },
+      {
+       "id": 346,
+       "level": 56
+      },
+      {
+       "id": 348,
+       "level": 56
+      },
+      {
+       "id": 376,
+       "level": 58
+      }
+     ]
+    }
+   ],
+   "types": [
+    "dark",
+    "ghost",
+    "ice",
+    "dragon",
+    "steel"
+   ],
+   "chapters": [
+    {
+     "name": "Conseil 4 : Damien",
+     "ace": 80
+    },
+    {
+     "name": "Conseil 4 : Spectra",
+     "ace": 85
+    },
+    {
+     "name": "Conseil 4 : Glacia",
+     "ace": 90
+    },
+    {
+     "name": "Conseil 4 : Aragon",
+     "ace": 95
+    },
+    {
+     "name": "Maître de la Ligue",
+     "ace": 95
+    }
+   ]
+  },
+  "sinnoh": {
+   "members": [
+    {
+     "leader": "Aaron",
+     "sprite": "aaron",
+     "type": "bug",
+     "champion": false,
+     "power": 0.48,
+     "team": [
+      {
+       "id": 269,
+       "level": 53
+      },
+      {
+       "id": 267,
+       "level": 53
+      },
+      {
+       "id": 416,
+       "level": 54
+      },
+      {
+       "id": 214,
+       "level": 54
+      },
+      {
+       "id": 452,
+       "level": 57
+      }
+     ]
+    },
+    {
+     "leader": "Terry",
+     "sprite": "bertha",
+     "type": "ground",
+     "champion": false,
+     "power": 0.72,
+     "team": [
+      {
+       "id": 340,
+       "level": 55
+      },
+      {
+       "id": 472,
+       "level": 56
+      },
+      {
+       "id": 76,
+       "level": 56
+      },
+      {
+       "id": 464,
+       "level": 57
+      },
+      {
+       "id": 450,
+       "level": 59
+      }
+     ]
+    },
+    {
+     "leader": "Adrien",
+     "sprite": "flint",
+     "type": "fire",
+     "champion": false,
+     "power": 0.8,
+     "team": [
+      {
+       "id": 229,
+       "level": 58
+      },
+      {
+       "id": 136,
+       "level": 57
+      },
+      {
+       "id": 78,
+       "level": 58
+      },
+      {
+       "id": 392,
+       "level": 61
+      },
+      {
+       "id": 467,
+       "level": 57
+      }
+     ]
+    },
+    {
+     "leader": "Lucio",
+     "sprite": "lucian",
+     "type": "psychic",
+     "champion": false,
+     "power": 0.85,
+     "team": [
+      {
+       "id": 122,
+       "level": 59
+      },
+      {
+       "id": 203,
+       "level": 59
+      },
+      {
+       "id": 308,
+       "level": 60
+      },
+      {
+       "id": 65,
+       "level": 60
+      },
+      {
+       "id": 437,
+       "level": 63
+      }
+     ]
+    },
+    {
+     "leader": "Cynthia",
+     "sprite": "cynthia",
+     "type": "dragon",
+     "champion": true,
+     "power": 1.15,
+     "team": [
+      {
+       "id": 442,
+       "level": 91
+      },
+      {
+       "id": 407,
+       "level": 92
+      },
+      {
+       "id": 468,
+       "level": 93
+      },
+      {
+       "id": 448,
+       "level": 93
+      },
+      {
+       "id": 350,
+       "level": 94
+      },
+      {
+       "id": 445,
+       "level": 95
+      }
+     ]
+    }
+   ],
+   "types": [
+    "bug",
+    "ground",
+    "fire",
+    "psychic",
+    "dragon"
+   ],
+   "chapters": [
+    {
+     "name": "Conseil 4 : Aaron",
+     "ace": 80
+    },
+    {
+     "name": "Conseil 4 : Terry",
+     "ace": 85
+    },
+    {
+     "name": "Conseil 4 : Adrien",
+     "ace": 90
+    },
+    {
+     "name": "Conseil 4 : Lucio",
+     "ace": 95
+    },
+    {
+     "name": "Maître de la Ligue",
+     "ace": 95
+    }
+   ]
+  },
+  "unova": {
+   "members": [
+    {
+     "leader": "Anis",
+     "sprite": "shauntal",
+     "type": "ghost",
+     "champion": false,
+     "power": 0.89,
+     "team": [
+      {
+       "id": 563,
+       "level": 78
+      },
+      {
+       "id": 593,
+       "level": 78
+      },
+      {
+       "id": 623,
+       "level": 78
+      },
+      {
+       "id": 609,
+       "level": 80
+      }
+     ]
+    },
+    {
+     "leader": "Pieris",
+     "sprite": "grimsley",
+     "type": "dark",
+     "champion": false,
+     "power": 1,
+     "team": [
+      {
+       "id": 560,
+       "level": 83
+      },
+      {
+       "id": 510,
+       "level": 83
+      },
+      {
+       "id": 553,
+       "level": 83
+      },
+      {
+       "id": 625,
+       "level": 85
+      }
+     ]
+    },
+    {
+     "leader": "Percila",
+     "sprite": "caitlin",
+     "type": "psychic",
+     "champion": false,
+     "power": 0.86,
+     "team": [
+      {
+       "id": 579,
+       "level": 88
+      },
+      {
+       "id": 518,
+       "level": 88
+      },
+      {
+       "id": 561,
+       "level": 88
+      },
+      {
+       "id": 576,
+       "level": 90
+      }
+     ]
+    },
+    {
+     "leader": "Kunz",
+     "sprite": "marshal",
+     "type": "fighting",
+     "champion": false,
+     "power": 0.86,
+     "team": [
+      {
+       "id": 538,
+       "level": 93
+      },
+      {
+       "id": 539,
+       "level": 93
+      },
+      {
+       "id": 534,
+       "level": 93
+      },
+      {
+       "id": 620,
+       "level": 95
+      }
+     ]
+    },
+    {
+     "leader": "Ghetis",
+     "sprite": "ghetsis",
+     "type": "dark",
+     "champion": true,
+     "power": 0.83,
+     "team": [
+      {
+       "id": 563,
+       "level": 93
+      },
+      {
+       "id": 626,
+       "level": 93
+      },
+      {
+       "id": 537,
+       "level": 93
+      },
+      {
+       "id": 625,
+       "level": 93
+      },
+      {
+       "id": 604,
+       "level": 93
+      },
+      {
+       "id": 635,
+       "level": 95
+      }
+     ]
+    }
+   ],
+   "types": [
+    "ghost",
+    "dark",
+    "psychic",
+    "fighting"
+   ],
+   "chapters": [
+    {
+     "name": "Conseil 4 : Anis",
+     "ace": 80
+    },
+    {
+     "name": "Conseil 4 : Pieris",
+     "ace": 85
+    },
+    {
+     "name": "Conseil 4 : Percila",
+     "ace": 90
+    },
+    {
+     "name": "Conseil 4 : Kunz",
+     "ace": 95
+    },
+    {
+     "name": "Ghetis",
+     "ace": 95
+    }
+   ]
+  }
+ }
+}

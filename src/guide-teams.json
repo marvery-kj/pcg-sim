@@ -1,0 +1,2130 @@
+{
+ "144": {
+  "name": "急冻鸟",
+  "win": 69,
+  "rounds": 13.1,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "古空棘鱼",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "肋骨海龟",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "镰刀盔",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "战槌龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "145": {
+  "name": "闪电鸟",
+  "win": 89,
+  "rounds": 13.9,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "超甲狂犀",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "隆隆岩",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "战槌龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "几何雪花",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "146": {
+  "name": "火焰鸟",
+  "win": 5,
+  "rounds": 20.5,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "捷克罗姆",
+    "build": "辣+20%·R0"
+   },
+   {
+    "slot": 2,
+    "name": "始祖大鸟",
+    "build": "辣+14.9%·R0"
+   },
+   {
+    "slot": 3,
+    "name": "班基拉斯",
+    "build": "辣+19.7%·R0"
+   },
+   {
+    "slot": 4,
+    "name": "化石翼龙",
+    "build": "辣+20%·R0"
+   },
+   {
+    "slot": 5,
+    "name": "大朝北鼻",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "太古盔甲",
+    "build": "辣+18.9%·R0"
+   }
+  ]
+ },
+ "150": {
+  "name": "超梦",
+  "win": 17,
+  "rounds": 18.8,
+  "tag": "纯非传说",
+  "team": [
+   {
+    "slot": 1,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "花岩怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "巨钳螳螂",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "坦克臭鼬",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "泥偶巨人",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "三首恶龙",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "151": {
+  "name": "梦幻",
+  "win": 100,
+  "rounds": 12.5,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "骑拉帝纳（起源形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "花岩怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "巨钳螳螂",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "龙王蝎",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "坦克臭鼬",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "243": {
+  "name": "雷公",
+  "win": 3,
+  "rounds": 19.2,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "大钢蛇",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "龙头地鼠",
+    "build": "辣+19.3%·R0"
+   },
+   {
+    "slot": 4,
+    "name": "流氓鳄",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "烈咬陆鲨",
+    "build": "辣+15.6%·R0"
+   },
+   {
+    "slot": 6,
+    "name": "土台龟",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "244": {
+  "name": "炎帝",
+  "win": 3,
+  "rounds": 20.6,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "盖欧卡",
+    "build": "涩+20%·R0"
+   },
+   {
+    "slot": 2,
+    "name": "古空棘鱼",
+    "build": "辣+20%·R0"
+   },
+   {
+    "slot": 3,
+    "name": "肋骨海龟",
+    "build": "辣+20%·R0"
+   },
+   {
+    "slot": 4,
+    "name": "超甲狂犀",
+    "build": "辣+20%·R0"
+   },
+   {
+    "slot": 5,
+    "name": "镰刀盔",
+    "build": "辣+19.7%·R0"
+   },
+   {
+    "slot": 6,
+    "name": "战槌龙",
+    "build": "辣+16.8%·R0"
+   }
+  ]
+ },
+ "245": {
+  "name": "水君",
+  "win": 2,
+  "rounds": 35.8,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "坚果哑铃",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "乐天河童",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "电灯怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "罗丝雷朵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "椰蛋树",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "妙蛙花",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "249": {
+  "name": "洛奇亚",
+  "win": 3,
+  "rounds": 16.9,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "捷克罗姆",
+    "build": "辣+10%·R0"
+   },
+   {
+    "slot": 2,
+    "name": "自爆磁怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "战槌龙",
+    "build": "辣+10%·R0"
+   },
+   {
+    "slot": 4,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "玛狃拉",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "250": {
+  "name": "凤王",
+  "win": 5,
+  "rounds": 12.6,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "超甲狂犀",
+    "build": "辣+19.7%·R1"
+   },
+   {
+    "slot": 2,
+    "name": "战槌龙",
+    "build": "辣+19.7%·R1"
+   },
+   {
+    "slot": 3,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "隆隆岩",
+    "build": "辣+12.6%·R1"
+   },
+   {
+    "slot": 5,
+    "name": "树才怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "古空棘鱼",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "251": {
+  "name": "时拉比",
+  "win": 4,
+  "rounds": 11.2,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "骑士蜗牛",
+    "build": "辣+16.2%·R0"
+   },
+   {
+    "slot": 3,
+    "name": "巨钳螳螂",
+    "build": "辣+10%·R0"
+   },
+   {
+    "slot": 4,
+    "name": "火神蛾",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "结草贵妇（垃圾蓑衣）",
+    "build": "涩+10%·R0"
+   },
+   {
+    "slot": 6,
+    "name": "坚果哑铃",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "377": {
+  "name": "雷吉洛克",
+  "win": 24,
+  "rounds": 11.5,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "盖欧卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "巨蔓藤",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "椰蛋树",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "霸王花",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "呆壳兽",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "洛托姆（切割形态）",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "378": {
+  "name": "雷吉艾斯",
+  "win": 13,
+  "rounds": 16.2,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "比克提尼",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "火伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "炎武王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "战槌龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "艾路雷朵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "巨金怪",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "379": {
+  "name": "雷吉斯奇鲁",
+  "win": 3,
+  "rounds": 13.4,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "莱希拉姆",
+    "build": "涩+20%·R0"
+   },
+   {
+    "slot": 2,
+    "name": "艾路雷朵",
+    "build": "辣+12.6%·R0"
+   },
+   {
+    "slot": 3,
+    "name": "水晶灯火灵",
+    "build": "涩+10.9%·R0"
+   },
+   {
+    "slot": 4,
+    "name": "怪力",
+    "build": "辣+10%·R0"
+   },
+   {
+    "slot": 5,
+    "name": "赫拉克罗斯",
+    "build": "辣+20%·R0"
+   },
+   {
+    "slot": 6,
+    "name": "烈咬陆鲨",
+    "build": "辣+20%·R0"
+   }
+  ]
+ },
+ "380": {
+  "name": "拉帝亚斯",
+  "win": 100,
+  "rounds": 7.5,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "沙奈朵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "巨钳螳螂",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "381": {
+  "name": "拉帝欧斯",
+  "win": 100,
+  "rounds": 7.3,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "雷吉艾斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "沙奈朵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "巨钳螳螂",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "382": {
+  "name": "盖欧卡",
+  "win": 4,
+  "rounds": 11.9,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "坚果哑铃",
+    "build": "辣+20%·R1"
+   },
+   {
+    "slot": 2,
+    "name": "罗丝雷朵",
+    "build": "涩+20%·R1"
+   },
+   {
+    "slot": 3,
+    "name": "叶伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "尖牙笼",
+    "build": "辣+16.8%·R1"
+   },
+   {
+    "slot": 5,
+    "name": "狡猾天狗",
+    "build": "R1"
+   },
+   {
+    "slot": 6,
+    "name": "椰蛋树",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "383": {
+  "name": "固拉多",
+  "win": 7,
+  "rounds": 16.6,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "火神蛾",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "乐天河童",
+    "build": "R3"
+   },
+   {
+    "slot": 3,
+    "name": "罗丝雷朵",
+    "build": "R3"
+   },
+   {
+    "slot": 4,
+    "name": "刺甲贝",
+    "build": "R3"
+   },
+   {
+    "slot": 5,
+    "name": "帝牙海狮",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "椰蛋树",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "384": {
+  "name": "烈空坐",
+  "win": 100,
+  "rounds": 15,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "冰伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "急冻鸟",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "雷吉奇卡斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "雷吉艾斯",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "385": {
+  "name": "基拉祈",
+  "win": 29,
+  "rounds": 15.3,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "火神蛾",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "龙头地鼠",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "火伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "水晶灯火灵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "鸭嘴炎兽",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "386": {
+  "name": "代欧奇希斯",
+  "win": 10,
+  "rounds": 16.7,
+  "tag": "最低首通",
+  "team": [
+   {
+    "slot": 1,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "花岩怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "三首恶龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "玛狃拉",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "流氓鳄",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "480": {
+  "name": "由克希",
+  "win": 100,
+  "rounds": 16.4,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "玛狃拉",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "三首恶龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "月亮伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "达克莱伊",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "481": {
+  "name": "艾姆利多",
+  "win": 100,
+  "rounds": 8.4,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "达克莱伊",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "骑拉帝纳",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "花岩怪",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "482": {
+  "name": "亚克诺姆",
+  "win": 100,
+  "rounds": 15.9,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "达克莱伊",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "花岩怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "三首恶龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "玛狃拉",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "483": {
+  "name": "帝牙卢卡",
+  "win": 100,
+  "rounds": 15.3,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "艾路雷朵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "赫拉克罗斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "雷吉奇卡斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "美洛耶塔（舞步形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "土地云（灵兽形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "凯路迪欧",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "484": {
+  "name": "帕路奇亚",
+  "win": 100,
+  "rounds": 18.6,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "沙奈朵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "风妖精",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "请假王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "雷吉奇卡斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "骑拉帝纳",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "485": {
+  "name": "席多蓝恩",
+  "win": 100,
+  "rounds": 15.5,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "巨沼怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "盖欧卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "帕路奇亚",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "烈咬陆鲨",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "海兔兽",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "骑拉帝纳（起源形态）",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "486": {
+  "name": "雷吉奇卡斯",
+  "win": 100,
+  "rounds": 14.5,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "莱希拉姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "美洛耶塔（舞步形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "修建老匠",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "凯路迪欧",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "代拉基翁",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "投摔鬼",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "487": {
+  "name": "骑拉帝纳",
+  "win": 100,
+  "rounds": 8.1,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "帕路奇亚",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "雷吉奇卡斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "拉普拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "冰伊布",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "488": {
+  "name": "克雷色利亚",
+  "win": 100,
+  "rounds": 12.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "莱希拉姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "黑夜魔灵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "盖诺赛克特",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "491": {
+  "name": "达克莱伊",
+  "win": 100,
+  "rounds": 12.5,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "毕力吉翁",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "代拉基翁",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "凯路迪欧",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "美洛耶塔（舞步形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "怪力",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "赫拉克罗斯",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "492": {
+  "name": "谢米",
+  "win": 100,
+  "rounds": 13.3,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "莱希拉姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "席多蓝恩",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "火神蛾",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "火焰鸟",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "494": {
+  "name": "比克提尼",
+  "win": 100,
+  "rounds": 8.5,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "盖欧卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "帕路奇亚",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "骑拉帝纳（起源形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "呆壳兽",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "三首恶龙",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "638": {
+  "name": "勾帕路翁",
+  "win": 100,
+  "rounds": 8.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "水晶灯火灵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "莱希拉姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "火焰鸟",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "比克提尼",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "火神蛾",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "639": {
+  "name": "代拉基翁",
+  "win": 100,
+  "rounds": 12.1,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "固拉多",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "超梦",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "毒骷蛙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "巨蔓藤",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "椰蛋树",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "艾路雷朵",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "640": {
+  "name": "毕力吉翁",
+  "win": 100,
+  "rounds": 9.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "七夕青鸟",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "洛奇亚",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "火焰鸟",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "烈空坐",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "暴飞龙",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "641": {
+  "name": "龙卷云",
+  "win": 100,
+  "rounds": 5.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "闪电鸟",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "捷克罗姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "庞岩怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "雷电云（灵兽形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "古空棘鱼",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "642": {
+  "name": "雷电云",
+  "win": 100,
+  "rounds": 5.9,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "超甲狂犀",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "土地云",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "捷克罗姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "庞岩怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "代拉基翁",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "643": {
+  "name": "莱希拉姆",
+  "win": 100,
+  "rounds": 11.3,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "代拉基翁",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "固拉多",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "帕路奇亚",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "骑拉帝纳（起源形态）",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "644": {
+  "name": "捷克罗姆",
+  "win": 100,
+  "rounds": 11.7,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "风妖精",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "大钢蛇",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "顿甲",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "固拉多",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "隆隆岩",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "645": {
+  "name": "土地云",
+  "win": 100,
+  "rounds": 7.9,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "雷吉艾斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "冰伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "盖诺赛克特（冰冻卡带）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "帝牙海狮",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "雷吉奇卡斯",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "646": {
+  "name": "酋雷姆",
+  "win": 100,
+  "rounds": 13.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "巨金怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "基拉祈",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "盖诺赛克特",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "席多蓝恩",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "大朝北鼻",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "647": {
+  "name": "凯路迪欧",
+  "win": 100,
+  "rounds": 11.7,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "妙蛙花",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "洛奇亚",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "拉帝欧斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "椰蛋树",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "败露球菇",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "拉帝亚斯",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "648": {
+  "name": "美洛耶塔",
+  "win": 100,
+  "rounds": 9.8,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "花岩怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "勾魂眼",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "盖诺赛克特（火焰卡带）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "巨钳螳螂",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "649": {
+  "name": "盖诺赛克特（冰冻卡带）",
+  "win": 100,
+  "rounds": 9.5,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "莱希拉姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "比克提尼",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "席多蓝恩",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "火神蛾",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "火伊布",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10001": {
+  "name": "代欧奇希斯（攻击形态）",
+  "win": 100,
+  "rounds": 6.8,
+  "tag": "纯非传说",
+  "team": [
+   {
+    "slot": 1,
+    "name": "头巾混混",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "月亮伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "流氓鳄",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "花岩怪",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10002": {
+  "name": "代欧奇希斯（防御形态）",
+  "win": 100,
+  "rounds": 11.4,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "达克莱伊",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "三首恶龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "玛狃拉",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "流氓鳄",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10003": {
+  "name": "代欧奇希斯（速度形态）",
+  "win": 100,
+  "rounds": 8.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "达克莱伊",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "班基拉斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "劈斩司令",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "三首恶龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "玛狃拉",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "流氓鳄",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10006": {
+  "name": "谢米（天空形态）",
+  "win": 100,
+  "rounds": 11.6,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "盖诺赛克特（冰冻卡带）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "席多蓝恩",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "急冻鸟",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "比克提尼",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10007": {
+  "name": "骑拉帝纳（起源形态）",
+  "win": 100,
+  "rounds": 10.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "雷吉奇卡斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "帝牙卢卡",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "雷吉艾斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "帝牙海狮",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "拉普拉斯",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10018": {
+  "name": "美洛耶塔（舞步形态）",
+  "win": 100,
+  "rounds": 10.4,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "洛奇亚",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "水晶灯火灵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "超梦",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "骑拉帝纳（起源形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "凤王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "烈空坐",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10019": {
+  "name": "龙卷云（灵兽形态）",
+  "win": 100,
+  "rounds": 10,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "捷克罗姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "电龙",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "雷电云（灵兽形态）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "超甲狂犀",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "闪电鸟",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10020": {
+  "name": "雷电云（灵兽形态）",
+  "win": 100,
+  "rounds": 12.2,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "超甲狂犀",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "捷克罗姆",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "烈咬陆鲨",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "土地云",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "代拉基翁",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10021": {
+  "name": "土地云（灵兽形态）",
+  "win": 100,
+  "rounds": 7.8,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "酋雷姆（焰白酋雷姆）",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "冰伊布",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "水君",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "双倍多多冰",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "雷吉艾斯",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "盖欧卡",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10022": {
+  "name": "酋雷姆（暗黑酋雷姆）",
+  "win": 100,
+  "rounds": 12.4,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "席多蓝恩",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "巨金怪",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "基拉祈",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "骑士蜗牛",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "大朝北鼻",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "自爆磁怪",
+    "build": "裸R0"
+   }
+  ]
+ },
+ "10023": {
+  "name": "酋雷姆（焰白酋雷姆）",
+  "win": 100,
+  "rounds": 12.5,
+  "tag": "",
+  "team": [
+   {
+    "slot": 1,
+    "name": "炎武王",
+    "build": "裸R0"
+   },
+   {
+    "slot": 2,
+    "name": "代拉基翁",
+    "build": "裸R0"
+   },
+   {
+    "slot": 3,
+    "name": "凯路迪欧",
+    "build": "裸R0"
+   },
+   {
+    "slot": 4,
+    "name": "艾路雷朵",
+    "build": "裸R0"
+   },
+   {
+    "slot": 5,
+    "name": "基拉祈",
+    "build": "裸R0"
+   },
+   {
+    "slot": 6,
+    "name": "莱希拉姆",
+    "build": "裸R0"
+   }
+  ]
+ }
+}

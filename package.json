@@ -1,0 +1,18 @@
+{
+  "name": "pcg-sim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline team builder for PokeCatch Online legendary raids — the game's own battle code is the referee",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build-site.js",
+    "serve": "node tools/serve.js",
+    "gate": "node tools/gate.js",
+    "diffgame": "node tools/diffgame.js 2 30 --weather clear",
+    "reach": "node tools/reachability.js auto 60 300 600",
+    "prep": "node tools/prep-gamehost.js"
+  }
+}
